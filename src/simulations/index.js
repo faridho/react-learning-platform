@@ -1,0 +1,70 @@
+import {
+  JsxIntroSim,
+  JsxExpressionsSim,
+  JsxAttributesSim,
+  JsxIfStatementsSim,
+  ComponentsSim,
+  ClassComponentsSim,
+  PropsSim,
+  PropsDestructuringSim,
+  PropsChildrenSim,
+  EventsSim,
+  ConditionalsSim,
+  ListsSim,
+} from './SimulationsPart1';
+
+import {
+  FormsSim,
+  FormsSubmitSim,
+  TextareaSim,
+  SelectSim,
+  MultipleInputsSim,
+  CheckboxSim,
+  RadioSim,
+  PortalsSim,
+  SuspenseSim,
+  CssStylingSim,
+  CssModulesSim,
+  CssInJsSim,
+  RouterSim,
+} from './SimulationsPart2';
+
+import {
+  WhatIsHooksSim,
+  UseStateSim,
+  UseEffectSim,
+} from './SimulationsHooks';
+
+import { ReduxUnifiedSim } from './SimulationsRedux';
+
+export const SIMULATIONS = {
+  'jsx-intro': JsxIntroSim,
+  'jsx-expressions': JsxExpressionsSim,
+  'jsx-attributes': JsxAttributesSim,
+  'jsx-if-statements': JsxIfStatementsSim,
+  components: ComponentsSim,
+  'class-components': ClassComponentsSim,
+  props: PropsSim,
+  'props-destructuring': PropsDestructuringSim,
+  'props-children': PropsChildrenSim,
+  events: EventsSim,
+  conditionals: ConditionalsSim,
+  lists: ListsSim,
+  forms: FormsSim,
+  'forms-submit': FormsSubmitSim,
+  textarea: TextareaSim,
+  select: SelectSim,
+  'multiple-inputs': MultipleInputsSim,
+  checkbox: CheckboxSim,
+  radio: RadioSim,
+  portals: PortalsSim,
+  suspense: SuspenseSim,
+  'css-styling': CssStylingSim,
+  'css-modules': CssModulesSim,
+  'css-in-js': CssInJsSim,
+  router: RouterSim,
+  'what-is-hooks': WhatIsHooksSim,
+  'use-state': UseStateSim,
+  'use-effect': UseEffectSim,
+  redux: ReduxUnifiedSim,
+};

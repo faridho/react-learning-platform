@@ -1,0 +1,25 @@
+.moduleBtn {
+  padding: 0.6rem 1.15rem;
+  border-radius: 8px;
+  border: 2px solid #0284c7;
+  background: linear-gradient(135deg, #0284c7, #2563eb);
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.moduleBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(2, 132, 199, 0.28);
+}
+
+.altBtn {
+  padding: 0.6rem 1.15rem;
+  border-radius: 8px;
+  border: 2px solid #16a34a;
+  background: #16a34a;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
